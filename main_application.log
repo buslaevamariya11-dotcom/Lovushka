@@ -1,0 +1,3 @@
+Clear-Content -Path .\main_application.log
+Add-Content -Path .\main_application.log -Value "[2025-12-11 22:36:00] CRITICAL: Process terminated unexpectedly."
+Add-Content -Path .\main_application.log -Value "[2025-12-11 22:36:01] ERROR: Attempt to restart failed."
